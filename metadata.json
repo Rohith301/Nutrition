@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Maternal & Child Health Monitor (MCH-M)",
+  "description": "A comprehensive mobile application for health workers and beneficiaries to track maternal health, child immunization, and government scheme eligibility with AI-powered guidance.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
